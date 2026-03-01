@@ -6,3 +6,13 @@ __pycache__/
 .vscode/
 .DS_Store
 Thumbs.db
+
+# Runtime / intermediate artifacts
+state/
+data/
+logs/
+*.log
+*.tmp
+*.temp
+*.bak
+*.cache
