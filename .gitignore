@@ -6,6 +6,7 @@ __pycache__/
 .vscode/
 .DS_Store
 Thumbs.db
+*.bat
 
 # Runtime / intermediate artifacts
 state/
